@@ -7,6 +7,9 @@ draft: false
 ---
  <p align="right"> **Bold** *indicates Mizoguchi Lab. member.* </p>
  
+1.  **Chih-Lun Hsu**, **Ryotaro Sahashi**, **Po-Yen Chen**, and **Teruyasu Mizoguchi**  
+    under preparation
+
 1.  **R. Sahashi**, **PY. Chen**, and **T. Mizoguchi**  
     under preparation
 
@@ -77,14 +80,15 @@ draft: false
     submitted   [**arxiv**](https://arxiv.org/abs/2605.03515)
 
 
-1.  "Origin of Reduced Coercive Field in ScAlN: Synergy of Structural Softening and Dynamic Atomic Correlations"  
-    **R. Sahashi**, **P. Y. Chen**, and **T. Mizoguchi**  
-    submitted, (dynamic softening) [**arxiv**](https://arxiv.org/abs/2603.18710)
 
 1.  H.K. Moberg, **T. Mizoguchi**, ...., and A. Hellman  
     submitted
 
     **— 2026 —**  
+
+1.  "Origin of Reduced Coercive Field in ScAlN: Synergy of Structural Softening and Dynamic Atomic Correlations"  
+    **R. Sahashi**, **P. Y. Chen**, and **T. Mizoguchi**  
+    *npj Comp. Mater.*, in press [**arxiv**](https://arxiv.org/abs/2603.18710)
 
 1.   "Generative Inverse Estimation of 3D Atomic Coordination from Near-Edge Spectra via Equivariant Diffusion Models"  
      **R. Okubo**, **Y. Fujikata**, **I. Takahara**, and **T. Mizoguchi**  
@@ -104,7 +108,7 @@ draft: false
 
 1.  "Decoding Dopant-Induced Electronic Modulation in Graphene via Region-Resolved Machine Learning of XANES"  
     **Y. Wang**, A. Varadwaj, **T. Mizoguchi**, and M. Kotsugi  
-    *Digital Discovery*, (2026) in press. [**arxiv**](https://arxiv.org/abs/2603.29370)  
+    *Digital Discovery* (2026) 5 (11): 4761–4771. [**Open Access**](https://pubs.rsc.org/dd/article/5/11/4761/1364228/Decoding-dopant-induced-electronic-modulation-in), [**arxiv**](https://arxiv.org/abs/2603.29370)  
 
 1.  "Intrinsic Defect Energetics and Fluorine Doping Effects in Li2CO3 and Li2O2: A First-Principles Study"  
     **Y. Choi**, **T. Sugiura**, K. Mukai, N. Ishihara, S. Nakanishi, and **T. Mizoguchi**  
