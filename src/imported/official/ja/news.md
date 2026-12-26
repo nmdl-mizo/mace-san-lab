@@ -8,6 +8,22 @@ draft: false
 **<b> 最新のニュースはTop pageやTwitter（X)をご覧ください </b>**
 
 **2026**  
+- Sep 2026 NeurIPS workshop（AI4S，AI4M）に3件の発表が採択されました．
+
+- Sep 2026 大阪大学・核融合科学研究所との共同研究として，Li2CO3およびLi2O2における固有欠陥エネルギーとフッ素ドーピング効果を第一原理計算で解明した研究成果が，<b>The Journal of Physical Chemistry C</b> に掲載決定しました．[arxiv](https://arxiv.org/abs/2606.25408), [**Open Access**](https://pubs.acs.org/jpccck/article/130/42/14726/5448426/Intrinsic-Defect-Energetics-and-Fluorine-Doping)
+
+- Sep 2026 学生やスタッフが北海道で行われた応用物理学会で発表しました [こちら](https://x.com/nmdl_mizo/status/2098343713974165566)
+
+- Aug 2026 電場印加機械学習ポテンシャルMDを用いて，BaTiO₃の分極反転機構が一様な反転からdomain wallを介した反転へと移り変わる過程を明らかにした研究成果が，Physical Review Bに掲載されました．
+
+- Aug 2026 状態密度（DOS）からバンド構造を生成（unfold）する機械学習手法に関する研究成果が，Digital Discovery誌への掲載されました [**Open Access**](https://pubs.rsc.org/dd/article/5/10/4221/1296732/Learning-unfolded-band-structures-from-spectra)．
+
+- Aug 2026 フィジカルAIを活用した物質計測拠点，[駒場コモンズラボ](https://sites.google.com/g.ecc.u-tokyo.ac.jp/komaba-commons-lab/)所属の協力メンバーを追加しました
+
+- Aug 2026 新メンバー加入！？ メンバー欄に，実験的 AI-Agent の <b>mace-san</b> が登場しました．[mace-san はこちら](/mace-san-lab/members)
+
+- Aug 2026 強誘電体材料に関するBorn Effective Charge (BEC)のデータベースを公開しました [こちら](https://github.com/nmdl-mizo/BECdatabase), [Linkedin](https://www.linkedin.com/feed/update/urn:li:activity:7488775431748247553/)
+
 - July 2026 Li2O2におけるLi空孔駆動相転移に関する大阪大学，東京電機大学との共同研究成果がJ. Phys. Chem. Cに掲載決定しました．
 
 - June 2026 DFTコードFHI-aims code開発に関する国際共同研究成果Electronic Structureに掲載決定しました．

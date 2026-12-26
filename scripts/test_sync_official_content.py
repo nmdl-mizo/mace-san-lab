@@ -17,6 +17,12 @@ class OfficialSyncTests(unittest.TestCase):
         text = 'Izumi Takhara\n2026.April.\n[<u>GULP</u>] (https://gulp.curtin.edu.au/index.html)'
         self.assertEqual(rewrite_text(text), text)
 
+    def test_locale_relative_news_member_links(self):
+        source = '[Meet mace-san](../member/) <a href="../member">people</a> [日本語](/fr/member/)'
+        expected = '[Meet mace-san](/mace-san-lab/members) <a href="/mace-san-lab/members">people</a> [日本語](/mace-san-lab/members)'
+        self.assertEqual(rewrite_text(source), expected)
+        self.assertEqual(rewrite_text(expected), expected)
+
     def test_rewrite_idempotence(self):
         source = '[Members](/en/member) <img src="/images/mem/image7.png">'
         self.assertEqual(rewrite_text(rewrite_text(source)), rewrite_text(source))

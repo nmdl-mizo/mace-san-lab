@@ -8,6 +8,22 @@ draft: false
 **<b> Please see top-page, <u>[Mizoguchi Linkdin](https://www.linkedin.com/in/teruyasu-mizoguchi-035395284/)</u>, and <u>[lab X(mainly Japanese)](https://x.com/nmdl_mizo)</u> for the latest new! </b>**
 
 **2026　:**
+- Sep 2026 Three presentations have been accepted at NeurIPS workshops (AI4S and AI4M).
+
+- Sep 2026 Our collaborative research with Osaka University and the National Institute for Fusion Science, using first-principles calculations to investigate intrinsic defect energetics and fluorine-doping effects in Li2CO3 and Li2O2, has been accepted for publication in <b>The Journal of Physical Chemistry C</b>. [arxiv](https://arxiv.org/abs/2606.25408), [**Open Access**](https://pubs.acs.org/jpccck/article/130/42/14726/5448426/Intrinsic-Defect-Energetics-and-Fluorine-Doping)
+
+- Sep 2026 Lab members made excellent preentations in JSAP@Hokkaido!! We have really enjoyed Hokkaido! [Here](https://x.com/nmdl_mizo/status/2098343713974165566)
+
+- Aug 2026 Our study using electric-field-driven machine-learning-potential molecular dynamics to reveal the transition from homogeneous to domain-wall-mediated polarization switching in BaTiO3 has been accepted for publication in Physical Review B.
+
+- Aug 2026 Our research on a machine learning method for generating (unfolding) band structures from the density of states (DOS) has been accepted for publication in Digital Discovery. [**Open Access**](https://pubs.rsc.org/dd/article/5/10/4221/1296732/Learning-unfolded-band-structures-from-spectra)．
+
+- Aug 2026 Welcome Fumihiko and Kohei from the [Komaba Commons Lab](https://sites.google.com/g.ecc.u-tokyo.ac.jp/komaba-commons-lab/eng_home) as new collaborative members in our Physical AI for Materials research activities!!
+
+- Aug 2026 New member joined!? Our member roster now includes the experimental AI-Agent <b>mace-san</b>. [Meet mace-san](/mace-san-lab/members)
+
+- Aug 2026 Database of Born Effective Charge (BEC) was released! [Here](https://github.com/nmdl-mizo/BECdatabase), [Linkedin](https://www.linkedin.com/feed/update/urn:li:activity:7488775431748247553/)
+
 - July 2026 A collaborative research paper on Li-vacancy phase transition in Li2O2 was accepted for publication in J. Phys. Chem. C.
 
 - June 2026 A big-collaboration research paper on FHI-aims code was accepted for publication in Electronic Structure.

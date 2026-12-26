@@ -56,7 +56,7 @@ def collect_image_refs(text: str) -> set[str]:
 def rewrite_text(text: str) -> str:
     text = re.sub(r'''(?<=["'(])/images/''', f'{BASE_PATH}/images/official/', text)
     for source, target in ROUTES.items():
-        text = re.sub(r'(?<=["\'(])/(?:en/)?' + source + r'/?(?=["\')#])',
+        text = re.sub(r'(?<=["\'(])(?:/(?:en/|fr/)?|\.\./)' + source + r'/?(?=["\')#])',
                       f'{BASE_PATH}/{target}', text)
     return text
 

@@ -7,14 +7,29 @@ draft: false
 ---
  <p align="right"> **Bold** *indicates Mizoguchi Lab. member.* </p>
  
-1.  **Chih-Lun Hsu**, **Ryotaro Sahashi**, **Po-Yen Chen**, and **Teruyasu Mizoguchi**  
-    under preparation
-
-1.  **R. Sahashi**, **PY. Chen**, and **T. Mizoguchi**  
-    under preparation
+1.  **溝口照康**  
+    in preparation
 
 1.  **K. Ueyama**, **I. Okuda**, and **T. Mizoguchi**  
     under preparation
+
+1.  **溝口照康**，**杉浦祐**  
+    現代化学，Submitted
+
+1.  **溝口照康**  
+    Submitted
+
+1.  **R. Sahashi**, **P.-Y. Chen**, and **T. Mizoguchi**  
+    Submitted
+
+1.  **C.-L. Hsu**, **R. Sahashi**, **P.-Y. Chen**, **Y. Wang**, and **T. Mizoguchi**  
+    Submitted
+
+1.  **R. Sahashi**, **PY. Chen**, and **T. Mizoguchi**  
+    "Invited Review" Submitted
+
+1.  **K. Miyamoto**, **I. Okuda**, **I. Takahara**, and **T. Mizoguchi**  
+    Submitted
 
 1.  "Machine learning for materials characterization" (Invited Review and Perspective)  
     **T. Mizoguchi**  
@@ -85,6 +100,14 @@ draft: false
     submitted
 
     **— 2026 —**  
+
+1.  "GPU acceleration of first-principles X-ray absorption spectra: an OpenACC port of XSpectra in Quantum ESPRESSO"  
+    **Yinan Wang** and **Teruyasu Mizoguchi**  
+    (2026) [**ChemRxiv**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012423/v1)
+
+1.  "Ultrafast Sliding Ferroelectric Switching in Bilayer Hexagonal Boron Nitride Revealed by Deep Learning Molecular Dynamics"  
+    **Y. Wang**, **P.Y. Chen**, and **T. Mizoguchi**  
+    (2026) [**arxiv**](https://arxiv.org/abs/2604.27342)
 
 1.  "Origin of Reduced Coercive Field in ScAlN: Synergy of Structural Softening and Dynamic Atomic Correlations"  
     **R. Sahashi**, **P. Y. Chen**, and **T. Mizoguchi**  
@@ -1354,12 +1377,4 @@ draft: false
      I. Tanaka, H. Araki, M. Yoshiya, **T. Mizoguchi**, F. Oba, H. Adachi  
      *Phys. Rev B, 60 (1999) 4944.*  
 
-## プレプリント
 
-1.  "GPU acceleration of first-principles X-ray absorption spectra: an OpenACC port of XSpectra in Quantum ESPRESSO"  
-    **Yinan Wang** and **Teruyasu Mizoguchi**  
-    [**ChemRxiv**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012423/v1)
-
-1.  "Ultrafast Sliding Ferroelectric Switching in Bilayer Hexagonal Boron Nitride Revealed by Deep Learning Molecular Dynamics"  
-    **Y. Wang**, **P.Y. Chen**, and **T. Mizoguchi**  
-    [**arxiv**](https://arxiv.org/abs/2604.27342)

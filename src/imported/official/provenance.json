@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/nmdl-mizo/nmdl-mizo.github.io",
-  "source_commit": "294599077aa06e8c756b5d3179ee9039976f93f2",
+  "source_commit": "82e305ea1e22be50939eee999ef6dfef5ed86b1f",
   "files": [
     {
       "source": "src/content/about/english/-index.md",
@@ -20,7 +20,7 @@
     {
       "source": "src/content/manuscript/english/-index.md",
       "destination": "src/imported/official/manuscripts.md",
-      "source_text_sha256": "99019640ffc7cf055710eeb7282f0f04d767adedfd733a6ed1928fe409222a66"
+      "source_text_sha256": "d07595f797b0cffb498241ed70a1e5cc164f62d10a2c4fe60d62511a77487713"
     },
     {
       "source": "src/content/invited/english/-index.md",
@@ -55,7 +55,7 @@
     {
       "source": "src/content/news/english/-index.md",
       "destination": "src/imported/official/news.md",
-      "source_text_sha256": "481db93e03c6b850a152fc7c7691eb0227aed82ed6753d4b6c677117a0e6c9dd"
+      "source_text_sha256": "6c20c8d96bd0f6c6b4d9c4616e18a5211d7dec0708a3978dedfc14a6aa305eb8"
     },
     {
       "source": "src/content/address/english/-index.md",
@@ -85,7 +85,7 @@
     {
       "source": "src/content/manuscript/french/-index.md",
       "destination": "src/imported/official/ja/manuscripts.md",
-      "source_text_sha256": "098a27bc8aad4bf4eb7c539613f01a43d83af6935538048ff71ad97948be7bdd"
+      "source_text_sha256": "d07595f797b0cffb498241ed70a1e5cc164f62d10a2c4fe60d62511a77487713"
     },
     {
       "source": "src/content/invited/french/-index.md",
@@ -120,7 +120,7 @@
     {
       "source": "src/content/news/french/-index.md",
       "destination": "src/imported/official/ja/news.md",
-      "source_text_sha256": "ff4e6b6e8b430be7150f15953c3196227ea0aa59b54e1dee88d10d9adac0ef52"
+      "source_text_sha256": "2887bbb515ed06366e31be16d39582a0ecb457f53ce1710304b83f36d715e13e"
     },
     {
       "source": "src/content/address/french/-index.md",
