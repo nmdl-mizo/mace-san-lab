@@ -6,8 +6,8 @@ image: ""
 draft: false
 ---
 
-1.  "結晶成長ハンドブック"
-     4.4.4「EELS」執筆担当 
+1.  ["結晶成長ハンドブック"](https://www.kyoritsu-pub.co.jp/book/b10193966.html)  
+     4.4.2「EELS」執筆担当
 
 1.  "強誘電体研究の新展開"
      NTS出版

@@ -6,6 +6,9 @@ image: ""
 draft: false
 ---
 
+1.  ["結晶成長ハンドブック"](https://www.kyoritsu-pub.co.jp/book/b10193966.html)  
+     4.4.2「EELS」執筆担当
+
 1.  "強誘電体研究の新展開"
      NTS出版
      第２編・第４節「機械学習ポテンシャルを利用した強誘電体のドメインダイナミクス解析」執筆担当（Chen Poyen，溝口照康） 
