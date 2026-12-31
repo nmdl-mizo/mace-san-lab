@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/nmdl-mizo/nmdl-mizo.github.io",
-  "source_commit": "3f5f2d0fac15aa2157dc3b15ace5b23ec29dd4b3",
+  "source_commit": "1cbe17c2d3c902111be5151f8bd9976cd0a6049d",
   "files": [
     {
       "source": "src/content/about/english/-index.md",
@@ -20,7 +20,7 @@
     {
       "source": "src/content/manuscript/english/-index.md",
       "destination": "src/imported/official/manuscripts.md",
-      "source_text_sha256": "e8d6f0ce40fc8c08461c6d68a05079ff60636475a6841bcfe497936ee8cf96f0"
+      "source_text_sha256": "efe6d41ab229f0b50694d0e810451e5e7a294775fa8571148849e3ed45455c57"
     },
     {
       "source": "src/content/invited/english/-index.md",
@@ -85,7 +85,7 @@
     {
       "source": "src/content/manuscript/french/-index.md",
       "destination": "src/imported/official/ja/manuscripts.md",
-      "source_text_sha256": "e8d6f0ce40fc8c08461c6d68a05079ff60636475a6841bcfe497936ee8cf96f0"
+      "source_text_sha256": "efe6d41ab229f0b50694d0e810451e5e7a294775fa8571148849e3ed45455c57"
     },
     {
       "source": "src/content/invited/french/-index.md",

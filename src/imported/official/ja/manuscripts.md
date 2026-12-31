@@ -8,7 +8,10 @@ draft: false
  <p align="right"> **Bold** *indicates Mizoguchi Lab. member.* </p>
  
 1.  **溝口照康**  
-    in preparation
+    in preparation (電子材料）
+
+1.  **溝口照康**  
+    in preparation (セラ協）
 
 1.  **K. Ueyama**, **I. Okuda**, and **T. Mizoguchi**  
     under preparation
@@ -21,14 +24,15 @@ draft: false
     現代化学，Submitted
 
 1.  **溝口照康**  
-    Submitted
+    Submitted（X線）
 
 1.  "Piezoelectric enhancement in ScAlN by Schottky vacancy pairs: Elastic softening and configuration-dependent polarization response"  
     **R. Sahashi**, **P.-Y. Chen**, and **T. Mizoguchi**  
     Submitted [**arxiv**](https://arxiv.org/abs/2612.43176)
 
-1.  **C.-L. Hsu**, **R. Sahashi**, **P.-Y. Chen**, **Y. Wang**, and **T. Mizoguchi**  
-    Submitted
+1.  "Structural Origin of Antiferroelectric-Ferroelectric Crossover in PbZrO<sub>3</sub> under Biaxial Strain with Machine-Learning Molecular Dynamics"  
+    **C.-L. Hsu**, **R. Sahashi**, **P.-Y. Chen**, **Y. Wang**, and **T. Mizoguchi**  
+    Submitted [**arxiv**](https://arxiv.org/abs/2612.47636)
 
 1.  "Finite-field molecular dynamics with machine-learning force fields: atomic-scale insights into the electric-field response of ferroelectrics and other dielectrics" (Invited Review)  
     **R. Sahashi**, **PY. Chen**, and **T. Mizoguchi**  
